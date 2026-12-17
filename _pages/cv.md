@@ -101,7 +101,7 @@ Selected Publications
 ======
 ### 2027
 1. Huy Q. Le, Ye Lin Tun, Yu Qiao, **Minh N. H. Nguyen**, Eui-Nam Huh, Choong Seon Hong, "Mitigating Domain Shift in Federated Learning via Intra- and Inter-Domain Prototypes", Pattern Recognition, Volume 183, Part C, 2027, [Arxiv](https://arxiv.org/abs/2501.08521) [Paper](https://www.sciencedirect.com/science/article/pii/S0031320326020947)
-2. Thwal Chu Myaet, Ye Lin Tun, **Minh N.H. Nguyen**, Eui-Nam Huh, and Choong Seon Hong "CLIP-PING: Lightweight CLIP Models with Proximus Intrinsic Neighbors Guidance for Resource-Constrained Vision-Language Systems", Neurocomputing, 2027 [Paper](https://www.sciencedirect.com/science/article/abs/pii/S0925231226030298)
+2. Thwal Chu Myaet, Ye Lin Tun, **Minh N.H. Nguyen**, Eui-Nam Huh, and Choong Seon Hong "CLIP-PING: Lightweight CLIP Models with Proximus Intrinsic Neighbors Guidance for Resource-Constrained Vision-Language Systems", , Neurocomputing, Volume 713, 2027. [Paper](https://www.sciencedirect.com/science/article/abs/pii/S0925231226030298)
 3. Anh Tran, **Minh N. H. Nguyen**  et. al "TSPC: A Two-Stage Phoneme-Centric Architecture for code-switching Vietnamese-English Speech Recognition", Submitted in 2026, [Arxiv](https://arxiv.org/abs/2509.05983)
 4. "Context-Guided BiomedUNet for Multimodal Kidney Mass Segmentation", Submitted, 2027
 5. "Are Software Metrics Obsolete in the Era of Code-LLMs? An Empirical Study on Code Smell Detection", Submitted in 2026
