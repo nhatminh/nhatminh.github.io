@@ -68,12 +68,13 @@ Projects
 
 Keynotes & Tutorials
 ======
-1. Keynote Speaker in SCIN 2026, "Towards Knowledge Transfer and Collaborative Mechanisms across Distributed Models in Federated and Democratized Learning", [Conf Link](https://scin26.nicepage.io/Keynotes.html)
-2. Keynote Speaker in AIM-2024, "Federated Learning: Towards Knowledge Transfer Across Models", [Conf Link](https://artificialintelligence.unitedscientificgroup.org/)
-3. Keynote Speaker in EAI ADHOCNETS-2023, "Federated Learning: Towards Large-scale Distributed Learning Systems", [Conf Link](https://adhocnets.eai-conferences.org/)
-4. Keynote Speaker in Workshops in USAID Partnership for Higher Education Reform project 2024, "Federated Learning and Democratized Learning: Towards Large-scale Distributed Learning Systems"
-5. Tutorial for Applied AI in education for board of leaders of high, secondary, primary schools in Danang, Quang Nam, Quang Ngai in 2025 and Gia Lai in 2026
-6. Founding ([@InoTechViet](https://www.youtube.com/@InoTechViet/)) Youtube channel for sharing R&D Skills.
+1. Keynote Speaker in ESIT 2027, "Towards Knowledge Transfer and Collaborative Mechanisms across Distributed Models in Federated and Democratized Learning", [Conf Link](https://esit-conference.vercel.app/)
+2. Keynote Speaker in SCIN 2026, "Towards Knowledge Transfer and Collaborative Mechanisms across Distributed Models in Federated and Democratized Learning", [Conf Link](https://scin26.nicepage.io/Keynotes.html)
+3. Keynote Speaker in AIM-2024, "Federated Learning: Towards Knowledge Transfer Across Models", [Conf Link](https://artificialintelligence.unitedscientificgroup.org/)
+4. Keynote Speaker in EAI ADHOCNETS-2023, "Federated Learning: Towards Large-scale Distributed Learning Systems", [Conf Link](https://adhocnets.eai-conferences.org/)
+5. Keynote Speaker in Workshops in USAID Partnership for Higher Education Reform project 2024, "Federated Learning and Democratized Learning: Towards Large-scale Distributed Learning Systems"
+6. Tutorial for Applied AI in education for board of leaders of high, secondary, primary schools in Danang, Quang Nam, Quang Ngai in 2025 and Gia Lai in 2026
+7. Founding ([@InoTechViet](https://www.youtube.com/@InoTechViet/)) Youtube channel for sharing R&D Skills.
 
 
 Patents
